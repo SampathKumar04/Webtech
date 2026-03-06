@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structure Pseudo-Selector</title>
+    <style>
+        h1{
+            background-color: powderblue;
+        }
+        h1:first-child{
+            color: red;
+        }
+        h1:last-child{
+            color: red;
+        }
+        h1:nth-child(3){
+            color: yellow;
+        }
+        h1:nth-child(even){
+            color: orange;
+        }
+        h1:first-of-type{
+            color: green;
+        }
+        h1:last-of-type{
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>hello child1</h1>
+    <h1>hello child2</h1>
+    <h1>hello child3</h1>
+    <h1>hello child4</h1>
+    <h1>hello child5</h1>
+    <h1>hello child6</h1>
+    <h1>hello child7</h1>
+    <h1>ROCKY</h1>
+    <h1>hello child8</h1>
+    <h1>hello child9</h1>
+</body>
+</html>

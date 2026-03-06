@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Element Selector</title>
+    <style>
+        h1::before{
+            content: "YASH❤️";
+        }
+        h1::after{
+            content: "RADHIKA PANDIT❤️";
+        }
+        h1::first-letter{
+            background-color: black;
+            color: red;
+        }
+        h1::first-line{
+            background-color: rgb(83, 8, 163);
+            color: white;
+        }
+        li::marker{
+            content:"🙈";
+        }
+        li::selection{
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1> WEDS </h1>
+            <ol>
+                <li>before</li>
+                <li>after</li>
+                <li>first-letter</li>
+                <li>first-line</li>
+                <li>marker</li>
+                <li>selection</li>
+            </ol>
+</body>
+</html>
